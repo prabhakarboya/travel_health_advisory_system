@@ -1,0 +1,1001 @@
+city,AQI,PM2.5,PM10,NO2,SO2,CO,pollution_level
+Leh,110,46,155,46,14,0.45,Unhealthy
+Chennai,244,84,179,52,10,0.61,Moderate
+Bangalore,122,52,36,32,15,0.93,Moderate
+Jaipur,85,121,68,29,12,0.97,Hazardous
+Pune,289,25,20,15,7,0.22,Very Unhealthy
+Chennai,99,90,93,52,4,0.94,Hazardous
+Leh,150,49,229,26,6,0.82,Hazardous
+Srinagar,296,27,173,8,8,0.89,Hazardous
+Ahmedabad,68,45,228,50,8,0.15,Very Unhealthy
+Chennai,269,109,198,51,12,0.69,Good
+Bangalore,61,64,50,8,4,0.43,Good
+Delhi,161,62,63,30,9,0.39,Good
+Lucknow,110,123,138,5,17,0.96,Very Unhealthy
+Srinagar,229,104,164,17,19,0.85,Very Unhealthy
+Chennai,110,173,154,37,15,0.98,Good
+Delhi,141,46,128,57,5,0.6,Very Unhealthy
+Chennai,92,96,242,5,8,0.69,Moderate
+Ahmedabad,283,42,180,39,13,0.79,Moderate
+Coimbatore,230,54,123,7,6,0.66,Good
+Goa,89,86,223,49,18,0.76,Unhealthy
+Bangalore,214,151,129,39,18,0.16,Good
+Mumbai,186,57,240,60,5,0.12,Unhealthy
+Srinagar,226,98,99,38,13,0.16,Unhealthy
+Coimbatore,137,126,43,47,12,0.84,Moderate
+Ahmedabad,179,164,69,36,9,0.49,Very Unhealthy
+Ahmedabad,190,114,161,22,4,0.65,Good
+Delhi,176,52,100,38,18,0.2,Hazardous
+Pune,216,44,70,35,8,0.93,Unhealthy
+Srinagar,229,131,187,27,2,0.34,Good
+Delhi,177,137,182,22,13,0.13,Unhealthy
+Hyderabad,181,96,201,24,17,0.75,Hazardous
+Pune,133,147,35,7,7,0.62,Hazardous
+Goa,164,120,160,34,7,0.17,Unhealthy
+Ahmedabad,240,81,53,44,14,0.33,Unhealthy
+Delhi,140,67,76,42,2,0.61,Very Unhealthy
+Shimla,210,56,126,13,14,0.7,Good
+Leh,285,172,149,19,8,0.96,Moderate
+Bangalore,213,36,241,24,18,0.38,Very Unhealthy
+Chennai,209,18,60,27,6,0.35,Unhealthy
+Ahmedabad,212,61,229,36,20,0.68,Very Unhealthy
+Mumbai,42,82,233,34,19,0.67,Moderate
+Pune,56,175,57,58,9,0.59,Moderate
+Mumbai,61,43,207,12,7,0.26,Hazardous
+Delhi,298,121,215,9,15,0.13,Unhealthy
+Pune,278,85,140,41,4,0.11,Hazardous
+Ahmedabad,167,85,212,26,19,0.86,Very Unhealthy
+Shimla,198,147,243,20,4,0.37,Good
+Kolkata,114,67,85,35,8,0.64,Moderate
+Bangalore,109,134,184,24,15,0.88,Good
+Jaipur,178,56,248,21,13,0.32,Hazardous
+Bangalore,80,21,230,8,2,0.59,Good
+Hyderabad,259,174,229,21,2,0.88,Hazardous
+Mumbai,49,90,213,9,10,0.3,Good
+Bangalore,239,136,41,8,16,0.17,Good
+Lucknow,279,32,133,33,16,0.44,Moderate
+Delhi,202,179,53,29,13,0.66,Good
+Kolkata,300,111,48,6,4,0.52,Unhealthy
+Hyderabad,232,33,217,39,17,0.99,Good
+Leh,272,168,92,34,7,0.69,Unhealthy
+Kolkata,207,172,199,21,4,0.17,Moderate
+Pune,218,98,101,27,13,0.57,Unhealthy
+Lucknow,69,61,143,10,15,0.35,Good
+Jaipur,102,16,116,35,7,0.4,Very Unhealthy
+Kolkata,232,144,82,15,12,0.12,Unhealthy
+Srinagar,138,39,80,51,7,0.4,Moderate
+Lucknow,72,55,245,50,8,0.49,Hazardous
+Shimla,249,179,46,38,6,0.66,Good
+Ahmedabad,231,83,195,22,11,1.0,Hazardous
+Pune,60,161,245,47,7,0.29,Hazardous
+Kolkata,84,65,246,52,16,0.5,Hazardous
+Coimbatore,94,126,225,57,5,0.62,Hazardous
+Ahmedabad,175,142,172,55,20,0.52,Hazardous
+Srinagar,254,98,130,10,11,0.97,Hazardous
+Srinagar,268,20,221,40,20,0.37,Good
+Coimbatore,129,135,162,31,5,0.61,Moderate
+Coimbatore,35,169,153,51,7,0.88,Moderate
+Chennai,132,100,234,59,12,0.46,Hazardous
+Chennai,121,150,167,31,11,0.16,Moderate
+Pune,95,152,63,14,13,0.31,Hazardous
+Kolkata,290,68,165,58,16,0.51,Very Unhealthy
+Jaipur,216,38,56,53,18,0.67,Moderate
+Chennai,70,20,194,41,5,0.51,Very Unhealthy
+Lucknow,131,82,170,22,13,0.21,Very Unhealthy
+Mumbai,105,173,124,49,6,0.28,Moderate
+Mumbai,198,79,232,14,14,0.19,Very Unhealthy
+Coimbatore,240,125,201,13,10,0.73,Moderate
+Bangalore,198,49,69,32,5,0.32,Very Unhealthy
+Chennai,290,111,28,41,17,0.55,Very Unhealthy
+Coimbatore,257,165,95,31,7,0.83,Very Unhealthy
+Delhi,247,46,46,13,17,0.19,Unhealthy
+Shimla,224,20,215,47,5,0.14,Very Unhealthy
+Shimla,199,170,24,38,14,0.57,Hazardous
+Jaipur,123,75,76,57,3,0.59,Unhealthy
+Chennai,266,146,211,35,4,0.53,Good
+Hyderabad,86,138,58,47,5,0.19,Good
+Pune,150,134,208,59,2,0.6,Very Unhealthy
+Leh,267,76,135,36,19,0.53,Moderate
+Hyderabad,41,94,175,42,12,0.27,Hazardous
+Goa,93,152,64,24,3,0.27,Moderate
+Srinagar,195,177,234,20,16,0.92,Very Unhealthy
+Kolkata,70,56,217,51,19,0.19,Good
+Kolkata,251,70,123,8,11,0.24,Hazardous
+Hyderabad,282,98,129,25,14,0.29,Hazardous
+Chennai,115,149,235,7,15,0.93,Very Unhealthy
+Shimla,157,121,115,33,13,0.48,Hazardous
+Shimla,50,112,169,47,12,0.84,Unhealthy
+Shimla,240,88,111,51,3,0.53,Unhealthy
+Pune,148,86,141,33,6,0.68,Moderate
+Hyderabad,192,30,99,57,16,0.85,Unhealthy
+Goa,106,175,48,21,7,0.34,Moderate
+Chennai,246,18,212,12,17,0.95,Very Unhealthy
+Coimbatore,75,28,61,60,20,0.74,Unhealthy
+Leh,84,163,218,59,2,0.31,Very Unhealthy
+Srinagar,118,150,43,18,11,0.94,Very Unhealthy
+Coimbatore,107,91,67,23,20,0.82,Moderate
+Delhi,158,150,162,57,14,0.37,Moderate
+Srinagar,249,53,20,32,6,0.21,Moderate
+Shimla,78,12,227,56,17,0.78,Unhealthy
+Jaipur,290,142,210,23,7,0.92,Hazardous
+Jaipur,141,17,91,7,14,0.1,Moderate
+Srinagar,157,147,37,49,20,0.27,Good
+Coimbatore,289,136,94,20,14,0.85,Unhealthy
+Jaipur,102,155,142,54,4,0.63,Good
+Chennai,205,91,100,45,12,0.25,Unhealthy
+Pune,222,148,249,38,17,0.92,Hazardous
+Lucknow,110,34,123,14,14,0.9,Good
+Pune,272,123,187,6,12,0.29,Very Unhealthy
+Pune,160,146,142,56,16,0.26,Hazardous
+Jaipur,182,116,121,24,6,0.52,Unhealthy
+Chennai,192,136,131,25,15,0.31,Very Unhealthy
+Ahmedabad,269,174,178,58,13,0.92,Good
+Delhi,288,18,218,54,6,0.94,Moderate
+Goa,102,84,226,51,19,0.93,Unhealthy
+Coimbatore,227,157,108,55,5,0.93,Hazardous
+Shimla,58,178,175,59,7,0.18,Moderate
+Delhi,120,155,222,45,18,0.17,Very Unhealthy
+Kolkata,270,139,94,36,14,0.16,Moderate
+Delhi,117,78,192,15,12,0.3,Hazardous
+Bangalore,127,70,62,41,12,0.31,Hazardous
+Ahmedabad,126,78,155,16,7,0.94,Moderate
+Lucknow,184,105,44,15,17,0.36,Very Unhealthy
+Delhi,51,173,46,14,6,0.5,Good
+Shimla,263,136,32,42,2,0.79,Very Unhealthy
+Shimla,180,105,216,55,19,0.41,Moderate
+Bangalore,163,22,196,56,5,0.59,Unhealthy
+Goa,92,96,118,40,11,0.7,Moderate
+Shimla,192,146,204,59,19,0.78,Very Unhealthy
+Goa,295,132,72,19,20,0.29,Hazardous
+Chennai,206,69,199,10,7,0.73,Very Unhealthy
+Mumbai,181,64,150,28,14,0.17,Very Unhealthy
+Jaipur,60,134,179,24,17,0.87,Good
+Bangalore,126,99,166,7,19,0.76,Hazardous
+Coimbatore,145,177,180,29,14,0.76,Very Unhealthy
+Lucknow,146,87,71,54,13,0.8,Hazardous
+Mumbai,95,136,113,34,9,0.16,Hazardous
+Bangalore,214,58,178,12,11,0.79,Moderate
+Lucknow,207,76,125,48,11,0.28,Unhealthy
+Pune,118,162,141,14,8,0.13,Unhealthy
+Kolkata,232,47,239,43,6,0.73,Hazardous
+Shimla,140,59,193,11,3,0.52,Good
+Pune,131,101,63,10,12,0.65,Unhealthy
+Pune,38,16,73,6,8,0.87,Very Unhealthy
+Ahmedabad,239,177,156,20,2,0.75,Hazardous
+Chennai,240,56,76,52,12,0.88,Good
+Shimla,200,50,80,46,18,0.54,Moderate
+Srinagar,204,45,241,47,17,0.95,Very Unhealthy
+Jaipur,190,22,222,51,12,0.7,Good
+Hyderabad,121,102,223,32,14,0.28,Moderate
+Delhi,277,72,239,57,18,0.73,Very Unhealthy
+Pune,41,128,211,32,7,0.21,Unhealthy
+Jaipur,190,86,47,51,4,0.57,Good
+Coimbatore,65,43,189,28,20,0.78,Very Unhealthy
+Ahmedabad,219,69,189,41,8,0.15,Good
+Hyderabad,99,71,137,51,4,0.96,Very Unhealthy
+Bangalore,101,150,52,29,19,0.65,Good
+Goa,46,35,201,7,18,0.89,Moderate
+Kolkata,139,25,184,17,12,0.55,Unhealthy
+Coimbatore,125,100,75,11,3,0.42,Hazardous
+Mumbai,175,10,186,60,19,0.62,Very Unhealthy
+Lucknow,86,72,194,54,2,0.54,Moderate
+Srinagar,258,177,47,31,16,0.77,Moderate
+Bangalore,155,41,175,43,17,0.83,Hazardous
+Chennai,265,120,101,38,6,0.54,Moderate
+Pune,189,59,247,54,9,0.96,Moderate
+Bangalore,165,50,95,36,5,0.22,Moderate
+Kolkata,254,121,172,29,12,0.55,Good
+Delhi,261,149,135,23,13,0.72,Unhealthy
+Delhi,287,95,25,47,14,0.97,Hazardous
+Kolkata,172,105,147,42,7,0.12,Good
+Shimla,169,170,125,43,20,0.76,Hazardous
+Chennai,63,92,32,40,9,0.13,Very Unhealthy
+Ahmedabad,80,86,200,38,5,0.59,Moderate
+Shimla,188,45,137,31,11,0.54,Hazardous
+Pune,167,175,46,39,8,0.97,Moderate
+Delhi,31,120,93,24,5,0.99,Very Unhealthy
+Pune,258,98,53,33,10,0.34,Very Unhealthy
+Delhi,236,29,202,24,6,0.57,Good
+Jaipur,257,26,57,13,14,0.46,Hazardous
+Srinagar,259,127,237,59,7,0.24,Moderate
+Leh,289,179,166,27,10,0.5,Very Unhealthy
+Jaipur,252,56,174,31,6,0.5,Unhealthy
+Coimbatore,175,116,66,10,11,0.94,Hazardous
+Mumbai,128,67,115,9,11,0.29,Unhealthy
+Delhi,53,134,60,56,11,0.2,Moderate
+Mumbai,249,49,147,51,15,0.89,Good
+Lucknow,180,143,38,33,2,0.42,Hazardous
+Coimbatore,175,170,168,59,11,0.95,Very Unhealthy
+Bangalore,74,165,176,43,16,0.94,Moderate
+Shimla,98,176,150,11,17,0.45,Moderate
+Lucknow,187,180,180,27,12,1.0,Very Unhealthy
+Ahmedabad,181,117,22,14,6,0.46,Unhealthy
+Lucknow,71,88,163,45,2,0.37,Hazardous
+Leh,298,121,166,57,19,0.82,Good
+Goa,176,16,194,37,5,0.74,Hazardous
+Bangalore,51,72,45,24,16,0.71,Moderate
+Shimla,77,153,149,23,6,0.1,Very Unhealthy
+Bangalore,96,135,110,60,17,0.92,Unhealthy
+Chennai,278,85,83,25,5,0.34,Good
+Hyderabad,87,33,170,14,17,0.56,Unhealthy
+Goa,283,49,212,46,9,0.49,Very Unhealthy
+Jaipur,276,91,50,34,13,0.87,Moderate
+Jaipur,124,89,168,14,11,0.17,Good
+Jaipur,58,97,107,30,13,0.33,Moderate
+Hyderabad,288,92,137,31,14,0.83,Good
+Srinagar,172,67,72,36,5,0.63,Good
+Kolkata,245,73,230,38,15,0.79,Hazardous
+Ahmedabad,141,135,174,12,7,0.8,Good
+Shimla,157,177,164,7,15,0.49,Very Unhealthy
+Kolkata,226,121,246,57,10,0.62,Moderate
+Coimbatore,67,33,244,25,3,0.53,Moderate
+Jaipur,84,154,73,36,13,0.46,Hazardous
+Goa,127,60,114,11,18,0.72,Moderate
+Ahmedabad,235,152,230,34,13,0.38,Hazardous
+Bangalore,50,138,66,37,13,0.59,Unhealthy
+Delhi,106,146,172,25,19,0.81,Good
+Jaipur,270,140,202,43,18,0.53,Unhealthy
+Shimla,198,168,34,30,17,0.43,Hazardous
+Pune,285,51,247,18,3,0.85,Unhealthy
+Pune,241,88,31,24,6,0.8,Hazardous
+Shimla,114,38,197,8,11,0.27,Unhealthy
+Coimbatore,38,105,95,22,6,0.25,Moderate
+Kolkata,30,53,153,43,3,0.14,Hazardous
+Kolkata,33,136,40,27,12,0.77,Good
+Ahmedabad,106,27,157,52,15,0.14,Good
+Lucknow,293,108,46,17,16,0.97,Very Unhealthy
+Delhi,100,90,64,52,2,0.32,Unhealthy
+Delhi,192,96,26,33,5,0.76,Hazardous
+Jaipur,208,77,139,13,9,0.7,Good
+Bangalore,70,18,184,22,13,0.92,Very Unhealthy
+Srinagar,79,129,91,25,11,0.84,Good
+Chennai,295,120,144,11,15,0.18,Moderate
+Ahmedabad,241,24,145,14,9,0.47,Good
+Goa,197,22,123,25,11,0.22,Very Unhealthy
+Goa,223,97,226,24,2,0.69,Hazardous
+Kolkata,222,142,196,10,12,0.18,Hazardous
+Lucknow,58,11,63,45,9,0.94,Good
+Coimbatore,71,75,34,30,10,0.99,Moderate
+Srinagar,177,111,98,46,4,0.43,Good
+Lucknow,49,114,45,41,5,0.97,Hazardous
+Goa,220,118,155,8,16,0.28,Good
+Leh,166,15,123,47,5,0.51,Unhealthy
+Coimbatore,125,21,228,17,6,0.4,Very Unhealthy
+Lucknow,170,67,109,25,10,0.66,Unhealthy
+Kolkata,94,84,141,32,3,0.7,Very Unhealthy
+Delhi,192,108,184,51,11,0.52,Unhealthy
+Leh,169,70,28,13,10,0.65,Very Unhealthy
+Ahmedabad,162,16,49,30,13,0.59,Good
+Lucknow,242,130,244,36,3,0.87,Good
+Lucknow,269,89,101,47,8,0.81,Hazardous
+Srinagar,148,31,25,38,20,0.23,Good
+Goa,202,179,45,43,6,0.7,Hazardous
+Delhi,94,34,206,16,2,0.73,Hazardous
+Kolkata,50,51,176,60,8,0.92,Moderate
+Mumbai,132,78,28,35,18,0.73,Hazardous
+Shimla,115,103,215,52,20,0.84,Good
+Shimla,175,175,197,40,13,0.71,Very Unhealthy
+Hyderabad,96,27,138,7,13,0.6,Good
+Delhi,119,125,142,30,12,0.54,Hazardous
+Mumbai,277,54,242,34,13,0.19,Good
+Kolkata,127,141,117,38,18,0.1,Good
+Delhi,191,37,84,42,17,0.68,Moderate
+Chennai,245,28,119,6,19,0.99,Good
+Goa,65,25,188,39,13,0.2,Hazardous
+Pune,237,162,20,13,11,0.57,Very Unhealthy
+Lucknow,285,18,168,40,7,0.87,Unhealthy
+Coimbatore,96,56,205,17,10,0.32,Moderate
+Srinagar,108,17,198,8,15,0.66,Unhealthy
+Pune,87,14,55,51,20,0.91,Hazardous
+Leh,58,41,117,56,8,0.96,Unhealthy
+Bangalore,204,107,188,9,5,0.21,Very Unhealthy
+Coimbatore,137,149,29,25,15,0.17,Good
+Kolkata,138,81,144,30,6,0.8,Very Unhealthy
+Kolkata,194,57,165,12,5,0.84,Moderate
+Goa,174,114,192,56,12,1.0,Very Unhealthy
+Delhi,237,62,21,15,4,0.14,Very Unhealthy
+Kolkata,67,15,101,30,16,0.28,Moderate
+Chennai,275,27,200,53,13,0.5,Good
+Srinagar,167,129,209,9,7,0.48,Hazardous
+Chennai,163,116,40,7,14,0.14,Unhealthy
+Coimbatore,53,12,85,36,18,0.53,Moderate
+Delhi,288,125,32,53,16,0.35,Good
+Pune,250,81,222,28,11,0.46,Hazardous
+Pune,185,165,250,26,16,0.43,Moderate
+Lucknow,66,107,250,48,13,0.84,Hazardous
+Lucknow,159,57,165,55,6,0.94,Unhealthy
+Coimbatore,225,60,190,41,11,0.39,Good
+Kolkata,261,108,182,41,8,0.78,Good
+Srinagar,46,34,197,21,9,0.47,Moderate
+Coimbatore,232,43,196,7,16,0.99,Very Unhealthy
+Delhi,129,138,54,11,4,0.81,Moderate
+Mumbai,118,75,122,42,10,0.92,Moderate
+Mumbai,38,178,213,10,4,0.34,Moderate
+Coimbatore,86,80,169,44,14,0.36,Good
+Goa,250,58,223,28,3,0.6,Moderate
+Goa,126,123,58,45,15,0.99,Very Unhealthy
+Delhi,71,117,55,34,11,0.46,Moderate
+Hyderabad,210,126,107,26,3,0.39,Unhealthy
+Leh,191,124,169,43,11,0.96,Moderate
+Lucknow,179,75,154,52,4,0.71,Very Unhealthy
+Mumbai,213,23,92,27,4,0.53,Good
+Goa,75,178,203,40,6,0.58,Very Unhealthy
+Kolkata,52,86,187,11,4,0.93,Hazardous
+Bangalore,232,75,241,20,15,0.68,Very Unhealthy
+Coimbatore,186,33,94,36,20,0.87,Good
+Ahmedabad,269,48,169,52,12,0.34,Good
+Hyderabad,67,150,187,48,12,0.11,Unhealthy
+Coimbatore,299,19,204,22,2,0.59,Moderate
+Leh,197,27,73,7,5,0.16,Unhealthy
+Srinagar,151,171,100,22,15,0.59,Good
+Coimbatore,236,114,35,59,18,0.58,Good
+Goa,171,171,159,33,11,0.14,Good
+Chennai,167,168,189,49,20,0.5,Good
+Pune,151,40,140,49,17,0.17,Moderate
+Srinagar,171,140,111,17,5,0.7,Moderate
+Ahmedabad,138,168,112,13,11,0.27,Unhealthy
+Shimla,232,171,97,50,10,0.91,Moderate
+Lucknow,185,95,29,44,7,0.62,Good
+Shimla,73,101,89,18,2,0.39,Very Unhealthy
+Pune,100,112,164,25,2,0.85,Unhealthy
+Ahmedabad,42,75,250,13,5,0.41,Good
+Pune,260,99,160,23,14,0.42,Moderate
+Srinagar,154,139,206,37,6,0.48,Unhealthy
+Pune,251,140,172,59,13,0.84,Unhealthy
+Delhi,124,84,100,54,2,0.91,Moderate
+Goa,71,35,83,9,17,0.75,Unhealthy
+Lucknow,281,56,227,10,4,0.56,Hazardous
+Coimbatore,198,134,47,9,5,0.72,Hazardous
+Bangalore,97,68,197,17,5,0.6,Unhealthy
+Lucknow,73,75,241,9,15,0.41,Unhealthy
+Lucknow,298,41,132,22,2,0.76,Very Unhealthy
+Bangalore,295,144,195,50,7,0.86,Very Unhealthy
+Kolkata,172,55,123,20,8,0.29,Moderate
+Goa,157,62,104,53,10,0.56,Moderate
+Kolkata,158,120,223,40,12,0.28,Moderate
+Srinagar,202,36,138,58,14,0.99,Very Unhealthy
+Coimbatore,219,80,205,46,17,0.58,Good
+Hyderabad,37,34,169,44,8,0.4,Very Unhealthy
+Bangalore,168,14,175,16,10,0.3,Moderate
+Delhi,240,164,143,59,19,0.62,Hazardous
+Leh,89,116,167,8,11,0.25,Good
+Goa,130,164,108,8,9,0.68,Good
+Ahmedabad,252,125,155,18,2,0.12,Very Unhealthy
+Bangalore,51,126,173,57,14,0.86,Unhealthy
+Pune,122,149,84,21,11,0.28,Very Unhealthy
+Srinagar,115,126,33,55,3,0.18,Very Unhealthy
+Coimbatore,220,51,20,39,16,0.62,Unhealthy
+Kolkata,209,71,101,30,16,0.8,Hazardous
+Ahmedabad,39,161,124,13,16,0.27,Very Unhealthy
+Bangalore,53,28,87,9,17,0.95,Very Unhealthy
+Goa,245,32,143,56,9,0.36,Unhealthy
+Chennai,219,27,208,20,17,0.85,Good
+Coimbatore,33,51,109,30,8,0.84,Good
+Goa,103,74,234,49,6,0.12,Very Unhealthy
+Srinagar,278,113,181,26,8,0.68,Unhealthy
+Lucknow,162,21,205,59,15,0.29,Good
+Delhi,68,75,197,14,16,0.67,Very Unhealthy
+Srinagar,273,32,242,25,9,0.54,Hazardous
+Bangalore,285,33,186,32,17,0.92,Good
+Jaipur,138,24,175,35,16,0.37,Moderate
+Bangalore,228,167,76,59,9,0.7,Good
+Delhi,85,46,232,32,8,0.85,Very Unhealthy
+Ahmedabad,202,54,139,58,5,0.52,Unhealthy
+Chennai,274,178,195,7,15,0.8,Hazardous
+Shimla,127,71,173,14,12,0.65,Good
+Bangalore,71,138,231,18,17,0.7,Unhealthy
+Delhi,166,74,181,60,10,0.15,Moderate
+Lucknow,112,123,42,41,2,0.23,Good
+Coimbatore,193,68,66,39,7,0.46,Very Unhealthy
+Jaipur,186,167,146,56,8,0.62,Hazardous
+Goa,98,152,37,18,8,0.64,Good
+Coimbatore,258,162,169,47,14,0.49,Good
+Kolkata,140,61,140,51,13,0.25,Unhealthy
+Ahmedabad,112,78,216,27,17,0.95,Good
+Goa,233,130,39,46,19,0.85,Unhealthy
+Hyderabad,265,65,153,48,9,0.15,Unhealthy
+Goa,219,53,102,27,19,0.98,Very Unhealthy
+Ahmedabad,186,29,174,12,17,0.89,Moderate
+Kolkata,269,85,118,25,20,0.73,Unhealthy
+Ahmedabad,281,107,52,58,6,0.79,Moderate
+Delhi,295,58,184,14,3,0.41,Good
+Bangalore,228,134,77,57,19,0.32,Moderate
+Mumbai,181,36,69,7,3,0.28,Unhealthy
+Leh,197,91,111,5,11,0.85,Unhealthy
+Hyderabad,205,139,225,43,12,0.29,Very Unhealthy
+Pune,273,101,184,30,3,0.42,Unhealthy
+Lucknow,135,55,169,8,6,0.88,Hazardous
+Mumbai,72,147,152,17,10,0.95,Moderate
+Goa,35,80,102,19,16,0.2,Unhealthy
+Goa,287,117,173,44,10,0.48,Moderate
+Mumbai,51,40,239,20,9,0.74,Very Unhealthy
+Lucknow,282,88,90,27,12,0.21,Unhealthy
+Chennai,177,171,134,28,5,0.58,Moderate
+Chennai,299,90,106,42,10,0.6,Good
+Kolkata,178,51,87,14,2,0.62,Hazardous
+Hyderabad,122,39,89,10,16,0.98,Hazardous
+Kolkata,151,14,55,44,17,0.35,Very Unhealthy
+Pune,74,173,31,33,3,0.89,Very Unhealthy
+Pune,129,82,146,33,16,0.89,Good
+Mumbai,46,162,62,18,19,0.56,Very Unhealthy
+Delhi,200,141,112,53,4,0.31,Unhealthy
+Mumbai,164,131,122,48,15,0.11,Moderate
+Hyderabad,87,39,164,23,6,0.47,Hazardous
+Coimbatore,149,142,198,53,6,0.39,Hazardous
+Hyderabad,258,168,89,27,18,0.94,Unhealthy
+Shimla,294,37,24,9,9,0.38,Hazardous
+Kolkata,299,147,60,8,13,0.32,Unhealthy
+Chennai,297,54,48,48,2,0.79,Good
+Goa,137,24,42,11,6,0.32,Moderate
+Leh,255,25,244,45,12,0.34,Very Unhealthy
+Srinagar,155,89,80,23,20,0.84,Very Unhealthy
+Bangalore,107,98,92,7,5,0.94,Unhealthy
+Delhi,114,108,86,5,5,0.45,Unhealthy
+Ahmedabad,235,106,222,14,7,0.69,Very Unhealthy
+Lucknow,88,28,53,30,9,0.79,Very Unhealthy
+Shimla,232,125,25,21,9,0.28,Unhealthy
+Delhi,219,83,131,27,13,0.8,Very Unhealthy
+Goa,141,20,217,17,7,0.4,Hazardous
+Goa,93,174,142,7,7,0.92,Very Unhealthy
+Shimla,79,120,171,52,20,0.39,Moderate
+Pune,282,73,72,54,10,0.23,Unhealthy
+Lucknow,65,38,132,59,20,0.3,Good
+Chennai,126,177,28,15,2,0.99,Hazardous
+Ahmedabad,237,93,185,52,19,0.78,Good
+Mumbai,66,77,78,60,10,0.96,Moderate
+Lucknow,94,73,120,6,9,0.9,Very Unhealthy
+Pune,43,143,122,39,16,0.31,Very Unhealthy
+Jaipur,263,141,113,36,14,0.66,Moderate
+Goa,123,76,97,15,20,0.86,Hazardous
+Leh,232,95,81,26,18,0.56,Hazardous
+Kolkata,60,29,58,26,9,0.24,Moderate
+Leh,62,155,108,40,4,0.52,Very Unhealthy
+Goa,116,99,68,16,3,0.72,Moderate
+Goa,43,88,153,30,3,0.53,Unhealthy
+Coimbatore,115,33,244,55,8,0.7,Hazardous
+Bangalore,72,12,111,30,2,0.43,Very Unhealthy
+Coimbatore,96,163,188,53,2,0.65,Hazardous
+Delhi,220,146,23,53,18,0.81,Moderate
+Delhi,157,22,100,50,18,0.26,Moderate
+Leh,118,75,136,53,8,0.43,Unhealthy
+Ahmedabad,256,16,149,60,7,0.62,Hazardous
+Ahmedabad,297,176,36,36,3,0.71,Unhealthy
+Pune,274,161,198,60,9,0.16,Moderate
+Kolkata,35,29,226,8,4,0.54,Moderate
+Pune,83,69,37,45,8,0.79,Good
+Chennai,292,12,166,43,18,0.5,Hazardous
+Chennai,132,153,196,55,6,0.59,Hazardous
+Goa,200,132,84,35,6,0.22,Unhealthy
+Coimbatore,30,51,186,47,8,0.82,Very Unhealthy
+Ahmedabad,148,75,117,18,15,0.53,Very Unhealthy
+Hyderabad,176,43,235,17,4,0.69,Very Unhealthy
+Jaipur,287,60,76,12,5,0.28,Unhealthy
+Goa,257,84,171,23,14,0.44,Good
+Chennai,171,91,243,50,9,0.21,Moderate
+Kolkata,53,153,186,41,9,0.47,Very Unhealthy
+Kolkata,136,99,35,11,6,0.35,Very Unhealthy
+Chennai,161,114,248,48,18,0.5,Moderate
+Pune,276,178,239,36,2,0.52,Moderate
+Ahmedabad,250,163,27,54,2,0.69,Unhealthy
+Coimbatore,167,160,205,12,3,0.78,Very Unhealthy
+Mumbai,33,144,240,34,13,0.31,Hazardous
+Jaipur,155,23,45,23,18,0.49,Unhealthy
+Goa,153,18,102,11,4,0.13,Hazardous
+Coimbatore,54,40,212,25,7,0.83,Very Unhealthy
+Hyderabad,184,128,195,47,16,0.31,Moderate
+Delhi,151,56,205,16,8,0.4,Very Unhealthy
+Delhi,280,95,128,19,7,0.53,Unhealthy
+Delhi,292,157,91,38,19,0.98,Moderate
+Leh,273,28,40,32,9,0.15,Moderate
+Lucknow,107,58,27,51,18,0.19,Hazardous
+Bangalore,176,91,89,30,12,0.51,Moderate
+Jaipur,272,156,79,30,2,0.84,Very Unhealthy
+Kolkata,288,177,128,11,17,0.44,Moderate
+Pune,144,18,138,17,10,0.11,Good
+Srinagar,96,100,206,5,14,0.4,Very Unhealthy
+Coimbatore,199,13,186,14,18,0.24,Moderate
+Bangalore,33,14,45,37,4,0.19,Good
+Goa,282,140,30,25,4,0.64,Hazardous
+Kolkata,155,54,193,35,14,0.9,Good
+Coimbatore,115,45,23,52,10,0.24,Hazardous
+Pune,136,180,96,33,13,0.72,Moderate
+Delhi,287,100,38,24,19,0.83,Moderate
+Leh,124,22,130,57,11,0.48,Good
+Jaipur,44,26,116,55,12,0.97,Good
+Kolkata,92,170,233,49,15,0.2,Good
+Coimbatore,46,161,84,12,6,0.93,Hazardous
+Jaipur,243,107,166,59,18,0.47,Unhealthy
+Leh,47,77,22,57,17,0.14,Very Unhealthy
+Bangalore,207,161,223,56,16,0.53,Good
+Jaipur,55,27,212,15,12,0.68,Moderate
+Chennai,150,17,129,32,11,0.74,Unhealthy
+Ahmedabad,159,87,35,41,14,0.82,Very Unhealthy
+Coimbatore,207,12,194,57,5,0.63,Hazardous
+Shimla,105,139,57,49,10,0.34,Very Unhealthy
+Bangalore,116,90,210,10,10,0.68,Good
+Mumbai,202,64,134,15,6,0.52,Hazardous
+Jaipur,209,125,188,44,18,0.68,Very Unhealthy
+Pune,244,27,180,44,15,0.65,Unhealthy
+Goa,122,158,179,35,4,0.68,Hazardous
+Coimbatore,290,11,225,24,9,0.19,Good
+Goa,174,22,106,34,7,0.26,Moderate
+Kolkata,75,110,84,12,19,0.64,Good
+Bangalore,79,47,40,42,7,0.84,Very Unhealthy
+Lucknow,230,97,144,11,7,0.2,Hazardous
+Chennai,290,130,21,56,4,0.52,Good
+Jaipur,209,12,165,12,17,0.49,Hazardous
+Chennai,118,87,56,5,16,0.52,Moderate
+Hyderabad,101,180,133,49,19,0.98,Good
+Jaipur,60,83,38,14,18,0.89,Hazardous
+Leh,36,149,219,56,13,0.87,Unhealthy
+Kolkata,253,174,91,58,3,0.77,Moderate
+Jaipur,139,112,219,57,2,0.1,Unhealthy
+Mumbai,268,21,164,55,18,0.9,Hazardous
+Hyderabad,205,118,127,56,16,0.97,Moderate
+Ahmedabad,152,27,26,47,14,0.82,Good
+Hyderabad,62,120,44,37,7,0.66,Hazardous
+Srinagar,274,33,41,38,5,0.17,Very Unhealthy
+Jaipur,187,108,118,37,2,0.14,Moderate
+Shimla,296,108,150,41,12,0.14,Good
+Kolkata,209,175,155,36,17,0.67,Good
+Leh,154,22,64,50,4,0.35,Hazardous
+Mumbai,252,15,77,32,6,0.33,Very Unhealthy
+Shimla,160,23,247,47,12,0.28,Moderate
+Pune,102,55,179,18,12,0.66,Good
+Leh,252,20,103,56,16,0.94,Moderate
+Jaipur,235,104,168,16,20,0.25,Moderate
+Bangalore,63,58,138,45,3,0.31,Unhealthy
+Kolkata,45,36,244,60,14,0.32,Good
+Shimla,88,150,194,29,18,0.23,Hazardous
+Ahmedabad,202,90,133,46,2,0.77,Unhealthy
+Goa,167,28,87,14,15,0.44,Unhealthy
+Delhi,85,144,143,53,4,0.54,Good
+Srinagar,237,148,199,60,20,0.73,Hazardous
+Pune,284,45,175,24,17,0.33,Moderate
+Jaipur,196,43,117,44,9,0.64,Very Unhealthy
+Hyderabad,151,13,85,55,2,0.58,Unhealthy
+Shimla,298,119,107,58,11,0.8,Unhealthy
+Leh,183,161,36,29,12,0.28,Hazardous
+Bangalore,100,90,105,36,11,0.79,Moderate
+Jaipur,217,118,219,31,14,0.28,Moderate
+Goa,243,29,191,16,15,0.82,Good
+Bangalore,210,179,125,41,20,0.97,Very Unhealthy
+Ahmedabad,181,102,231,48,12,0.56,Unhealthy
+Ahmedabad,192,65,51,25,8,0.53,Unhealthy
+Chennai,248,21,231,39,19,0.7,Very Unhealthy
+Chennai,48,82,140,6,12,0.44,Moderate
+Ahmedabad,278,93,184,25,11,0.93,Very Unhealthy
+Goa,30,97,181,55,15,0.34,Very Unhealthy
+Hyderabad,30,147,238,19,16,0.91,Moderate
+Shimla,297,131,115,30,5,0.77,Moderate
+Jaipur,109,125,243,53,11,0.23,Moderate
+Srinagar,96,105,110,39,16,0.66,Good
+Lucknow,157,103,73,53,3,0.66,Unhealthy
+Delhi,275,162,209,34,3,0.78,Good
+Jaipur,127,142,53,33,6,0.54,Moderate
+Ahmedabad,146,28,169,34,20,0.44,Very Unhealthy
+Delhi,120,65,136,28,14,0.45,Good
+Ahmedabad,191,136,158,18,15,0.57,Very Unhealthy
+Hyderabad,61,99,188,22,13,0.89,Very Unhealthy
+Bangalore,48,107,141,9,18,0.32,Unhealthy
+Lucknow,149,111,97,8,18,0.87,Good
+Lucknow,213,17,191,42,11,0.21,Good
+Leh,105,73,190,18,4,0.4,Good
+Shimla,154,157,39,43,13,0.81,Moderate
+Bangalore,223,83,110,57,13,0.26,Hazardous
+Goa,151,66,163,24,11,0.19,Good
+Srinagar,254,174,153,34,10,0.16,Very Unhealthy
+Kolkata,222,153,46,26,6,0.78,Very Unhealthy
+Chennai,74,22,176,17,4,0.56,Unhealthy
+Coimbatore,165,168,177,54,8,0.26,Very Unhealthy
+Lucknow,49,180,241,9,20,0.38,Good
+Coimbatore,222,145,139,59,7,0.4,Unhealthy
+Jaipur,268,29,138,39,9,0.15,Very Unhealthy
+Bangalore,38,83,232,18,4,0.98,Hazardous
+Jaipur,130,128,174,51,5,0.59,Very Unhealthy
+Srinagar,153,116,233,38,10,0.59,Hazardous
+Shimla,180,143,162,33,17,0.86,Hazardous
+Hyderabad,83,144,226,14,15,0.58,Hazardous
+Delhi,123,143,66,39,14,0.49,Hazardous
+Ahmedabad,189,55,135,19,15,0.72,Moderate
+Jaipur,208,24,106,7,18,0.35,Moderate
+Mumbai,258,74,247,34,3,0.53,Very Unhealthy
+Bangalore,85,99,198,40,19,0.17,Hazardous
+Leh,139,94,205,13,4,0.32,Hazardous
+Coimbatore,182,78,86,14,15,0.71,Unhealthy
+Lucknow,270,133,128,32,17,0.11,Unhealthy
+Shimla,144,170,99,40,9,0.74,Very Unhealthy
+Ahmedabad,297,42,37,54,10,0.15,Hazardous
+Coimbatore,88,115,65,32,8,0.79,Hazardous
+Pune,78,176,212,9,9,0.16,Good
+Ahmedabad,212,179,184,11,18,0.79,Hazardous
+Hyderabad,125,70,53,18,8,0.53,Moderate
+Goa,222,76,148,43,15,0.15,Very Unhealthy
+Lucknow,126,131,137,35,6,0.16,Unhealthy
+Pune,292,13,184,54,6,0.75,Very Unhealthy
+Srinagar,267,122,34,26,4,0.9,Unhealthy
+Srinagar,225,28,120,24,17,0.52,Good
+Ahmedabad,51,145,250,26,2,0.53,Good
+Lucknow,85,149,118,36,2,0.4,Moderate
+Srinagar,97,92,196,38,14,0.98,Good
+Shimla,285,172,51,16,13,0.8,Very Unhealthy
+Ahmedabad,297,92,75,42,3,0.41,Moderate
+Kolkata,91,60,95,8,7,0.22,Moderate
+Mumbai,158,99,75,11,4,0.21,Unhealthy
+Delhi,58,67,48,6,11,0.54,Unhealthy
+Chennai,288,178,201,45,11,0.63,Moderate
+Goa,183,143,87,16,14,0.5,Moderate
+Leh,222,84,190,56,15,0.45,Hazardous
+Hyderabad,227,121,52,41,7,0.57,Good
+Pune,262,84,54,11,8,0.33,Unhealthy
+Delhi,199,89,204,43,7,0.4,Good
+Coimbatore,233,130,175,54,11,0.12,Good
+Mumbai,82,75,25,10,3,0.28,Unhealthy
+Coimbatore,222,180,74,50,18,0.68,Hazardous
+Shimla,63,176,92,12,6,0.2,Unhealthy
+Pune,140,68,96,18,3,0.3,Hazardous
+Coimbatore,56,102,64,48,16,0.46,Good
+Chennai,186,103,71,10,19,0.34,Hazardous
+Coimbatore,101,120,47,24,14,0.63,Very Unhealthy
+Jaipur,281,64,206,23,20,0.3,Good
+Ahmedabad,196,114,141,42,3,0.63,Moderate
+Srinagar,291,77,180,32,6,0.28,Hazardous
+Leh,239,130,65,7,20,0.16,Unhealthy
+Lucknow,89,168,73,46,14,0.29,Good
+Mumbai,193,180,184,50,5,0.32,Hazardous
+Delhi,171,37,50,47,10,0.62,Unhealthy
+Hyderabad,181,162,189,18,5,0.52,Unhealthy
+Srinagar,58,96,37,59,11,0.69,Hazardous
+Shimla,112,91,97,52,2,0.2,Very Unhealthy
+Lucknow,124,137,173,26,19,0.55,Good
+Srinagar,223,172,207,59,19,0.23,Moderate
+Delhi,76,127,47,5,15,0.48,Good
+Hyderabad,55,45,40,22,6,0.68,Unhealthy
+Hyderabad,56,168,207,42,3,0.26,Unhealthy
+Chennai,261,69,117,39,11,0.51,Moderate
+Mumbai,48,82,137,5,14,0.77,Good
+Pune,197,72,191,29,6,0.19,Very Unhealthy
+Shimla,263,12,72,30,7,0.37,Unhealthy
+Leh,116,75,139,53,15,0.92,Hazardous
+Coimbatore,234,14,29,21,18,0.19,Hazardous
+Shimla,187,37,241,48,8,0.69,Unhealthy
+Lucknow,170,141,141,41,18,0.58,Moderate
+Leh,90,101,61,45,2,0.73,Unhealthy
+Coimbatore,194,101,43,35,15,0.52,Unhealthy
+Chennai,234,31,107,17,7,0.31,Unhealthy
+Shimla,275,155,140,41,20,0.68,Moderate
+Shimla,133,102,213,53,8,0.24,Unhealthy
+Shimla,142,13,235,39,14,0.61,Very Unhealthy
+Ahmedabad,181,113,112,50,16,0.98,Moderate
+Pune,131,135,111,35,19,0.76,Hazardous
+Mumbai,122,47,85,25,4,0.65,Moderate
+Leh,30,79,172,38,16,0.77,Unhealthy
+Shimla,212,112,90,49,8,0.52,Moderate
+Jaipur,158,87,69,54,2,0.57,Very Unhealthy
+Delhi,283,61,140,20,3,0.71,Unhealthy
+Pune,126,167,61,22,10,0.62,Unhealthy
+Pune,48,80,129,21,19,0.54,Good
+Pune,276,36,154,57,3,0.95,Unhealthy
+Kolkata,103,53,21,58,15,0.85,Good
+Coimbatore,155,160,132,41,13,0.36,Hazardous
+Coimbatore,249,122,120,50,16,0.92,Moderate
+Delhi,204,172,139,12,8,0.3,Very Unhealthy
+Chennai,270,76,150,33,9,0.72,Good
+Bangalore,161,116,29,54,15,0.73,Unhealthy
+Hyderabad,183,83,46,19,3,0.42,Hazardous
+Ahmedabad,134,76,236,51,14,0.38,Very Unhealthy
+Shimla,284,88,58,22,11,0.46,Moderate
+Mumbai,56,43,163,58,19,0.11,Good
+Shimla,300,51,211,30,6,0.36,Unhealthy
+Chennai,148,53,26,35,18,0.29,Unhealthy
+Lucknow,32,63,227,24,2,0.11,Very Unhealthy
+Kolkata,212,15,81,40,17,0.54,Moderate
+Goa,51,170,50,34,5,1.0,Unhealthy
+Jaipur,115,50,178,31,17,0.69,Unhealthy
+Shimla,31,112,156,49,11,0.5,Very Unhealthy
+Jaipur,242,150,137,29,18,0.89,Moderate
+Shimla,205,49,137,60,2,0.79,Moderate
+Shimla,134,97,109,36,2,0.71,Moderate
+Lucknow,297,157,171,50,11,0.2,Moderate
+Delhi,114,168,60,18,3,0.22,Moderate
+Bangalore,251,38,229,12,10,0.97,Moderate
+Leh,132,58,148,48,14,0.87,Very Unhealthy
+Ahmedabad,146,118,118,7,15,0.16,Very Unhealthy
+Ahmedabad,98,10,144,19,4,1.0,Hazardous
+Delhi,150,16,136,18,6,0.32,Very Unhealthy
+Bangalore,60,158,152,37,7,0.57,Hazardous
+Mumbai,137,126,70,5,17,0.51,Hazardous
+Chennai,226,142,239,27,17,0.21,Good
+Lucknow,237,133,124,17,15,0.83,Unhealthy
+Srinagar,256,77,48,59,3,0.9,Unhealthy
+Srinagar,66,103,42,37,17,0.5,Good
+Lucknow,115,14,159,16,9,0.97,Hazardous
+Goa,256,82,55,9,4,0.74,Unhealthy
+Bangalore,285,104,81,53,18,0.89,Hazardous
+Shimla,170,152,84,58,2,0.79,Moderate
+Pune,177,59,203,11,19,0.39,Moderate
+Srinagar,215,145,41,15,18,0.59,Moderate
+Jaipur,31,64,152,37,15,0.11,Hazardous
+Lucknow,108,34,100,9,19,0.57,Unhealthy
+Chennai,296,165,186,44,19,0.19,Good
+Srinagar,212,68,101,51,3,0.72,Very Unhealthy
+Bangalore,287,58,54,56,12,0.24,Moderate
+Ahmedabad,285,99,78,13,4,0.28,Hazardous
+Lucknow,131,34,181,23,10,0.42,Good
+Coimbatore,150,153,103,13,2,0.86,Good
+Lucknow,159,47,241,32,3,0.72,Unhealthy
+Srinagar,157,153,231,20,19,0.6,Good
+Lucknow,206,172,140,24,16,0.37,Hazardous
+Coimbatore,96,125,27,6,13,0.23,Unhealthy
+Ahmedabad,180,142,145,40,11,0.72,Very Unhealthy
+Jaipur,122,111,225,17,2,0.73,Very Unhealthy
+Pune,203,124,30,57,15,0.68,Hazardous
+Leh,183,57,81,45,7,0.27,Unhealthy
+Hyderabad,211,175,87,42,3,0.96,Unhealthy
+Delhi,217,168,179,48,12,0.49,Moderate
+Delhi,298,75,190,5,20,0.17,Very Unhealthy
+Pune,141,146,166,25,5,0.37,Very Unhealthy
+Hyderabad,285,80,105,46,20,0.12,Very Unhealthy
+Ahmedabad,295,85,113,14,6,0.96,Good
+Ahmedabad,165,110,170,6,17,0.28,Very Unhealthy
+Shimla,63,47,186,32,8,0.9,Good
+Lucknow,182,90,237,26,12,0.55,Hazardous
+Delhi,31,58,228,28,19,0.68,Unhealthy
+Chennai,174,123,155,52,18,0.56,Hazardous
+Chennai,219,119,62,52,5,0.52,Moderate
+Leh,239,67,62,7,16,0.65,Unhealthy
+Srinagar,229,84,88,42,3,0.76,Good
+Chennai,51,22,107,48,18,0.78,Hazardous
+Ahmedabad,222,102,198,60,6,0.56,Very Unhealthy
+Hyderabad,274,154,127,25,19,0.46,Hazardous
+Srinagar,47,130,190,31,7,0.46,Good
+Srinagar,281,86,26,58,15,0.85,Hazardous
+Shimla,190,180,169,24,18,0.15,Very Unhealthy
+Pune,218,94,126,21,4,0.75,Very Unhealthy
+Hyderabad,170,137,55,23,16,0.33,Very Unhealthy
+Ahmedabad,259,19,39,22,11,0.19,Moderate
+Mumbai,296,168,75,41,18,0.18,Moderate
+Pune,35,158,83,26,9,0.28,Unhealthy
+Lucknow,276,38,139,36,18,0.41,Moderate
+Srinagar,246,150,78,26,10,0.64,Unhealthy
+Lucknow,287,93,203,27,4,0.82,Good
+Shimla,224,159,25,9,6,0.84,Hazardous
+Shimla,111,52,240,22,13,0.67,Good
+Jaipur,274,164,33,19,14,0.52,Very Unhealthy
+Lucknow,266,32,166,45,3,0.75,Very Unhealthy
+Hyderabad,42,18,231,54,20,0.68,Moderate
+Goa,277,59,45,23,8,0.75,Good
+Srinagar,237,175,96,31,9,0.93,Unhealthy
+Delhi,53,142,65,25,15,0.64,Very Unhealthy
+Delhi,113,180,20,60,4,0.5,Unhealthy
+Kolkata,153,124,71,49,12,0.76,Very Unhealthy
+Jaipur,262,163,125,14,10,0.6,Moderate
+Delhi,257,68,53,6,16,0.44,Hazardous
+Shimla,270,105,246,58,17,0.58,Moderate
+Lucknow,204,92,125,16,12,0.43,Very Unhealthy
+Pune,102,122,246,36,11,0.7,Very Unhealthy
+Jaipur,99,49,169,45,9,0.64,Hazardous
+Chennai,146,139,21,35,16,0.11,Good
+Chennai,288,119,159,39,8,0.49,Very Unhealthy
+Kolkata,46,131,174,41,10,0.65,Unhealthy
+Mumbai,264,39,161,10,5,0.95,Moderate
+Goa,232,55,50,9,17,0.13,Very Unhealthy
+Hyderabad,231,116,66,52,5,0.48,Hazardous
+Bangalore,41,63,191,14,15,0.5,Very Unhealthy
+Srinagar,157,132,232,20,12,0.5,Unhealthy
+Bangalore,115,16,160,47,12,0.71,Moderate
+Chennai,35,22,36,5,19,0.71,Moderate
+Chennai,47,169,205,42,17,0.77,Unhealthy
+Jaipur,194,131,50,60,7,0.77,Moderate
+Delhi,259,27,54,56,2,0.14,Unhealthy
+Shimla,36,137,137,53,9,0.24,Moderate
+Lucknow,98,117,85,26,8,0.61,Unhealthy
+Hyderabad,67,151,25,21,3,0.87,Good
+Jaipur,236,126,80,10,7,0.24,Very Unhealthy
+Kolkata,83,68,161,37,19,0.61,Unhealthy
+Chennai,50,153,32,43,7,0.3,Very Unhealthy
+Mumbai,141,166,55,11,7,0.94,Good
+Kolkata,299,26,212,21,14,0.84,Good
+Leh,65,168,213,40,3,0.73,Unhealthy
+Mumbai,217,97,85,5,20,0.63,Moderate
+Lucknow,155,72,35,40,11,0.95,Good
+Shimla,139,157,230,51,16,0.11,Good
+Goa,102,53,200,59,16,0.23,Hazardous
+Coimbatore,207,126,156,51,7,0.49,Moderate
+Kolkata,53,129,211,26,4,0.14,Hazardous
+Delhi,199,20,70,41,17,0.35,Moderate
+Lucknow,214,81,199,18,18,0.86,Hazardous
+Delhi,191,37,224,41,16,0.86,Hazardous
+Srinagar,274,143,229,10,9,0.66,Moderate
+Leh,198,108,158,34,15,0.68,Good
+Pune,75,45,88,31,18,0.54,Very Unhealthy
+Leh,171,49,202,21,11,0.18,Good
+Chennai,251,21,203,33,20,0.57,Moderate
+Jaipur,68,167,101,5,7,0.37,Moderate
+Lucknow,43,31,197,39,19,0.78,Good
+Ahmedabad,259,101,229,60,3,0.84,Moderate
+Lucknow,147,117,57,19,20,0.6,Hazardous
+Ahmedabad,138,169,232,47,15,0.23,Hazardous
+Lucknow,169,76,85,5,20,0.3,Unhealthy
+Delhi,272,133,189,30,3,0.44,Good
+Shimla,56,83,210,37,13,0.95,Hazardous
+Leh,201,73,99,42,18,0.82,Hazardous
+Mumbai,220,67,150,60,14,0.6,Moderate
+Hyderabad,290,113,227,12,2,0.3,Good
+Chennai,224,76,85,54,12,0.76,Unhealthy
+Goa,199,70,142,51,15,0.14,Unhealthy
+Mumbai,265,150,183,12,11,0.37,Unhealthy
+Bangalore,135,143,156,33,8,0.65,Very Unhealthy
+Goa,34,144,29,14,10,0.67,Unhealthy
+Bangalore,205,154,46,53,4,0.21,Good
+Pune,272,168,204,33,10,0.14,Very Unhealthy
+Srinagar,118,144,25,19,7,0.65,Moderate
+Goa,172,55,70,43,8,0.26,Moderate
+Bangalore,103,28,35,47,19,0.51,Moderate
+Goa,69,122,110,33,11,0.24,Hazardous
+Delhi,215,112,104,23,14,0.4,Very Unhealthy
+Kolkata,240,163,94,60,20,0.76,Unhealthy
+Pune,256,30,126,39,14,0.18,Hazardous
+Kolkata,123,53,111,10,17,0.79,Very Unhealthy
+Jaipur,300,150,96,7,3,0.32,Very Unhealthy
+Goa,200,33,148,46,8,0.17,Unhealthy
+Jaipur,46,135,207,58,8,0.36,Very Unhealthy
+Hyderabad,167,32,66,34,19,0.38,Moderate
+Pune,203,107,237,8,18,0.63,Hazardous
+Jaipur,275,50,82,6,6,0.31,Unhealthy
+Leh,265,110,197,38,8,0.65,Very Unhealthy
+Jaipur,248,123,94,25,16,0.28,Unhealthy
+Leh,104,117,85,42,17,0.76,Moderate
+Pune,80,138,42,47,18,0.2,Unhealthy
+Jaipur,59,145,166,55,11,0.33,Unhealthy
+Goa,57,127,78,8,18,0.93,Unhealthy
+Delhi,215,171,247,53,4,0.75,Moderate
+Kolkata,264,173,90,60,8,0.75,Unhealthy
+Pune,53,39,216,5,20,0.81,Very Unhealthy
+Hyderabad,107,91,172,18,12,0.69,Hazardous
+Bangalore,62,66,248,22,20,0.51,Unhealthy
+Chennai,210,144,72,47,10,0.61,Good
+Mumbai,91,49,60,29,7,0.81,Moderate
+Coimbatore,149,93,218,12,12,0.87,Unhealthy
+Leh,87,36,149,6,9,0.13,Very Unhealthy
+Leh,184,78,143,11,6,0.97,Good
+Goa,99,38,174,53,11,0.28,Good
+Chennai,118,93,196,29,9,0.78,Hazardous
+Mumbai,295,118,71,29,2,0.25,Hazardous
+Lucknow,273,94,36,40,16,0.72,Moderate
+Delhi,243,132,107,54,18,0.36,Very Unhealthy
+Delhi,244,80,164,33,16,0.38,Hazardous
+Jaipur,30,52,139,46,5,0.71,Very Unhealthy
+Hyderabad,276,13,79,20,2,1.0,Good
+Goa,96,17,200,20,8,0.36,Very Unhealthy
+Srinagar,277,136,184,41,9,0.21,Very Unhealthy
+Jaipur,94,170,113,33,5,0.4,Good
+Leh,130,101,112,47,11,0.97,Moderate
+Goa,195,83,31,31,6,0.16,Moderate
+Coimbatore,116,55,125,38,3,0.17,Very Unhealthy
+Mumbai,236,157,82,40,4,0.96,Hazardous
+Chennai,208,77,165,13,8,0.74,Unhealthy
+Pune,107,144,162,45,6,0.81,Good
+Jaipur,225,89,30,48,12,0.2,Very Unhealthy
+Shimla,250,82,91,27,14,0.59,Moderate
+Shimla,125,42,187,41,10,0.55,Hazardous
+Shimla,85,52,236,35,20,0.7,Good
+Ahmedabad,218,180,171,32,10,0.1,Unhealthy
+Pune,297,91,245,45,17,0.87,Unhealthy
+Coimbatore,66,67,161,34,7,0.35,Unhealthy
+Srinagar,271,98,124,54,3,0.84,Good
+Bangalore,232,50,188,30,18,0.2,Moderate
+Jaipur,230,126,177,56,13,0.32,Unhealthy
+Jaipur,214,27,201,26,10,0.19,Hazardous
+Lucknow,287,155,211,13,18,0.41,Moderate
+Leh,230,105,143,27,19,0.74,Unhealthy
+Kolkata,207,142,21,22,15,0.46,Good
+Mumbai,122,93,23,25,5,0.62,Moderate
+Delhi,89,62,75,27,10,0.8,Moderate
+Leh,103,91,39,11,19,0.16,Moderate
+Leh,225,129,123,5,12,0.63,Good
+Hyderabad,273,27,38,21,8,0.19,Unhealthy
+Pune,55,94,136,47,11,0.95,Moderate
+Mumbai,234,36,26,58,19,0.9,Unhealthy
+Bangalore,126,104,74,44,17,0.67,Good
+Leh,251,40,106,7,2,0.6,Moderate
+Bangalore,194,172,158,33,11,0.33,Moderate
+Kolkata,190,10,22,10,7,0.2,Unhealthy
+Mumbai,126,176,225,15,5,0.77,Hazardous
+Srinagar,231,139,183,45,7,1.0,Very Unhealthy
+Mumbai,34,49,235,19,7,0.37,Unhealthy
+Delhi,167,164,25,34,20,0.31,Hazardous
+Shimla,160,91,231,28,9,0.85,Very Unhealthy
+Chennai,269,84,205,42,8,0.6,Unhealthy
+Srinagar,76,98,79,58,16,0.22,Hazardous
+Mumbai,181,142,129,43,12,0.37,Moderate
+Pune,222,121,117,18,15,0.3,Good
+Bangalore,206,114,145,10,19,0.87,Unhealthy
+Hyderabad,50,92,37,40,3,0.96,Moderate
+Jaipur,286,117,200,42,3,0.42,Very Unhealthy
+Bangalore,289,119,184,53,4,0.65,Very Unhealthy
+Bangalore,245,14,151,45,13,0.71,Very Unhealthy
+Leh,226,100,197,12,17,0.33,Hazardous
+Srinagar,54,10,180,21,11,0.47,Good
+Kolkata,266,81,234,35,5,0.67,Unhealthy
+Delhi,265,103,113,59,13,0.48,Hazardous
+Lucknow,42,137,172,10,17,0.18,Unhealthy
+Chennai,104,66,169,39,17,0.58,Moderate
+Leh,204,122,125,40,8,0.36,Unhealthy
+Delhi,41,31,55,39,11,0.34,Hazardous
+Goa,243,58,163,43,15,0.67,Good
+Bangalore,158,173,46,32,19,0.74,Very Unhealthy
+Srinagar,116,128,235,17,8,0.96,Unhealthy
+Chennai,164,171,47,30,9,0.67,Hazardous
+Mumbai,45,179,243,17,9,0.13,Moderate
+Goa,273,62,197,18,18,0.28,Very Unhealthy
+Delhi,217,177,72,57,10,0.74,Very Unhealthy
+Hyderabad,187,141,230,26,11,0.68,Hazardous
+Shimla,161,111,154,41,19,0.18,Unhealthy
+Pune,125,22,213,49,15,0.67,Good
+Coimbatore,234,110,54,24,20,0.94,Hazardous
+Mumbai,85,146,96,15,9,0.71,Hazardous
+Lucknow,238,105,165,22,10,0.98,Moderate
+Pune,85,38,170,27,16,0.99,Unhealthy
+Srinagar,263,89,144,6,6,0.18,Unhealthy
+Srinagar,31,43,60,47,12,0.2,Unhealthy
+Bangalore,198,118,45,31,11,0.4,Unhealthy
+Kolkata,300,173,185,29,8,0.37,Very Unhealthy
+Delhi,166,48,133,26,5,0.47,Hazardous
+Chennai,51,173,114,60,5,0.41,Unhealthy
+Lucknow,85,41,176,40,14,0.2,Unhealthy
+Hyderabad,37,12,103,7,12,0.99,Very Unhealthy
+Ahmedabad,81,93,250,58,12,0.54,Very Unhealthy
+Ahmedabad,125,36,203,11,8,0.81,Unhealthy
+Ahmedabad,97,179,138,52,5,0.81,Very Unhealthy
+Lucknow,119,61,140,37,20,0.35,Unhealthy
+Mumbai,136,135,42,35,3,0.41,Unhealthy
+Ahmedabad,278,72,119,48,20,0.6,Unhealthy
+Hyderabad,191,98,219,25,18,0.58,Hazardous
+Delhi,154,99,120,40,16,0.79,Moderate
+Chennai,227,65,65,26,20,0.49,Moderate
+Kolkata,158,169,224,44,20,0.76,Hazardous
+Ahmedabad,95,171,161,41,18,0.22,Unhealthy
+Bangalore,300,16,152,10,7,0.57,Moderate
+Bangalore,89,127,80,7,4,0.46,Very Unhealthy
+Jaipur,131,83,225,41,10,0.41,Moderate
+Kolkata,110,17,68,5,18,0.31,Moderate
+Bangalore,217,75,219,19,8,0.89,Moderate
+Mumbai,57,25,215,18,7,0.52,Hazardous
+Goa,217,69,212,13,2,0.12,Hazardous
+Chennai,280,26,156,7,16,0.83,Hazardous
+Shimla,295,47,74,44,7,0.73,Moderate
+Jaipur,214,79,215,8,6,0.14,Hazardous
+Kolkata,102,47,88,41,10,0.89,Unhealthy
+Jaipur,230,180,37,51,17,0.65,Hazardous
+Hyderabad,207,10,112,50,10,0.24,Good
+Goa,234,162,79,32,7,0.15,Unhealthy
+Ahmedabad,141,123,222,26,17,0.5,Very Unhealthy
+Shimla,227,128,216,47,16,0.94,Very Unhealthy
+Jaipur,116,70,236,39,20,0.65,Moderate
+Coimbatore,259,109,41,40,6,0.81,Hazardous
+Kolkata,151,73,189,34,4,0.47,Unhealthy
+Srinagar,205,64,149,8,17,0.95,Very Unhealthy
+Delhi,283,172,148,44,12,0.54,Good
+Ahmedabad,192,153,121,12,20,0.24,Hazardous
+Hyderabad,51,45,66,33,12,0.58,Unhealthy
+Mumbai,153,10,115,36,19,0.13,Very Unhealthy
+Srinagar,198,21,81,46,15,0.99,Hazardous
+Shimla,80,137,116,22,17,0.11,Hazardous
+Bangalore,63,59,214,12,10,0.11,Moderate
+Shimla,282,162,38,37,7,0.69,Very Unhealthy
+Mumbai,188,34,237,27,12,0.18,Unhealthy
+Goa,69,156,246,19,16,0.63,Very Unhealthy
+Pune,212,135,140,49,5,0.57,Moderate
+Chennai,66,52,79,18,8,0.85,Good
+Ahmedabad,220,15,23,32,10,0.89,Very Unhealthy
+Mumbai,128,162,57,45,17,0.68,Very Unhealthy
+Ahmedabad,230,79,128,48,7,0.82,Good
+Lucknow,76,60,85,9,2,0.62,Very Unhealthy
+Goa,178,135,90,19,20,0.12,Very Unhealthy
+Delhi,195,172,218,46,4,0.53,Hazardous
+Ahmedabad,288,97,171,16,15,0.26,Unhealthy
+Ahmedabad,212,103,193,34,19,0.28,Moderate
+Chennai,82,45,243,21,3,0.25,Very Unhealthy
+Lucknow,279,53,94,60,9,0.58,Moderate
+Hyderabad,154,174,69,37,7,0.1,Moderate
